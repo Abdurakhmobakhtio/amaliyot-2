@@ -1,0 +1,187 @@
+header {
+    display: flex;
+    height: 105px;
+    align-items: center;
+    justify-content: space-around;
+    opacity: 4;
+}
+
+nav {
+    align-items: center;
+    display: flex;
+    gap: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.a {
+    color: #F57520;
+}
+
+.header_div {
+    align-items: center;
+    display: flex;
+    gap: 20px;
+}
+
+.bg_img {
+    background-image: url(./1\ \(1\).png);
+    height: 875px;
+}
+
+.left {
+    width: 679px;
+    height: 454px;
+    margin-left: 120px;
+    margin-top: 185px;
+}
+
+.section_h1 {
+    width: 384px;
+    height: 56px;
+    font-weight: 800;
+    font-size: 64px;
+    margin-left: 735px;
+}
+
+section {
+    background-color: rgb(113, 113, 113);
+    padding-top: 40px;
+
+}
+
+.div {
+    width: 400px;
+    height: 462px;
+    border-radius: 10px;
+    background-color: #101010;
+
+}
+
+.div_p {
+    color: #fff;
+    font-weight: 800;
+    font-size: 16px;
+    margin-left: 27px;
+}
+
+.div_2_p {
+    width: 315px;
+    height: 87px;
+    margin-left: 27px;
+    font-weight: 400;
+    font-size: 18px;
+    margin-top: 50px;
+    color: #fff;
+}
+
+.div:hover {
+    background-color: #F57520;
+}
+
+.input_h1 {
+    font-weight: 800;
+    font-size: 40px;
+    width: 620px;
+    height: 98px;
+    color: #fff;
+}
+
+
+
+
+.section_divs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding-bottom: 100px;
+}
+
+
+.olma {
+    display: flex;
+    background-color: #F57520;
+    width: 1075px !important;
+    height: 636px !important;
+    justify-content: space-around;
+}
+
+.olma_h1 {
+    width: 620px;
+    height: 98px;
+    font-weight: 800;
+    font-size: 40px;
+    color: #fff;
+}
+
+input {
+    width: 258px;
+    height: 46px;
+    border-radius: 10px;
+    padding-top: 10px;
+    padding-right: 16px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    gap: 10px;
+    border: none;
+}
+
+textarea {
+    width: 608px;
+    height: 154px;
+    border-radius: 10px;
+    padding-top: 10px;
+    padding-right: 16px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    gap: 10px;
+    border: none;
+}
+
+button {
+    width: 608px;
+    height: 52px;
+    border-radius: 10px;
+    padding-top: 16px;
+    padding-right: 80px;
+    padding-bottom: 16px;
+    padding-left: 80px;
+    gap: 10px;
+    border: none;
+    color: #F57520;
+}
+
+.winner {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 610px;
+    height: 354px;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    border: 2px solid red;
+}
+
+.text{
+    width: 610px;
+    height: 374px;
+    margin-left: 40px;
+}
+
+.ggo{
+    width: 850px;
+}
+
+iframe{
+    width: 1500px;
+}
+
+footer img{
+     width: 1500px;
+}
